@@ -1,0 +1,10 @@
+method: lora
+r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+target_modules: ["q_proj", "v_proj"]
+
+presets:
+  smoke:                  # fast local sanity check before a real cloud run
+    r: 4
+    lora_alpha: 8

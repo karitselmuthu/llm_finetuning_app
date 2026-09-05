@@ -1,0 +1,8 @@
+method: qlora
+r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+target_modules: ["q_proj", "v_proj"]
+load_in_4bit: true
+bnb_4bit_quant_type: "nf4"
+bnb_4bit_compute_dtype: "bfloat16"   # CUDA only; bitsandbytes has no MPS backend

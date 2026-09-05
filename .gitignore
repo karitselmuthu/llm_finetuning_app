@@ -1,0 +1,6 @@
+outputs/
+data/raw/
+data/processed/
+*.pyc
+__pycache__/
+.venv/
