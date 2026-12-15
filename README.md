@@ -1,4 +1,5 @@
 # llm_finetuning_app
+[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/llm_finetuning_app?style=flat-square)](https://github.com/karitselmuthu/llm_finetuning_app/languages)
 
 QLoRA-first fine-tuning project. Local Mac is for `--smoke` sanity checks only;
 real training runs on rented cloud GPUs (~$1-5/run for 7B QLoRA).
